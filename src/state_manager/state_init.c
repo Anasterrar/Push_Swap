@@ -6,11 +6,24 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/19 06:08:10 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/19 06:32:19 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 00:29:36 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+static int	get_strategy(char *argv)
+{
+	if (!ft_strcmp(argv, "--simple"))
+		return (SIMPLE);
+	if (!ft_strcmp(argv, "--medium"))
+		return (MEDIUM);
+	if (!ft_strcmp(argv, "--complex"))
+		return (COMPLEX);
+	if (!ft_strcmp(argv, "--adaptive"))
+		return (ADAPTIVE);
+	return (ADAPTIVE);
+}
 
 static t_state	*create_state(void)
 {
@@ -20,7 +33,7 @@ static t_state	*create_state(void)
 	if (!state)
 		return (NULL);
 	state->bench_mode = 0;
-	state->strategy = NULL;
+	state->strategy = 3;
 	return (state);
 }
 
@@ -35,12 +48,11 @@ t_state	*state_init(int argc, char **argv)
 	i = 1;
 	while (i < argc)
 	{
-		if (ft_strcmp(argv[i], "--bench") == 0)
+		if (!ft_strcmp(argv[i], "--bench"))
 			state->bench_mode = 1;
 		else if (argv[i][0] == '-' && ft_strcmp(argv[i], "--bench") != 0)
-			state->strategy = ft_strdup(argv[i]);
+			state->strategy = get_strategy(argv[i]);
 		i++;
 	}
-	//if (!state->strategy)
 	return (state);
 }
