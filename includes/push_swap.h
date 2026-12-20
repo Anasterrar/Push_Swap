@@ -6,12 +6,14 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/14 00:23:09 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/19 06:22:09 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 02:30:17 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #define PUSH_SWAP_H
+#include <unistd.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include "utils.h"
 #include "state_manager.h"
 

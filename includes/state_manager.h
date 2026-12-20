@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/19 06:20:22 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/20 00:20:26 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 00:53:42 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,3 +28,4 @@ typedef struct s_state
 
 t_state	*state_init(int argc, char **argv);
 void	destroy_state(t_state *state);
+void	print_state(t_state *state);

@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/17 05:57:13 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/19 04:03:33 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 00:43:19 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@
 **     None if mallocs fail.
 */
 
-t_stack	*creat_slack(size_t size)
+t_stack	*create_slack(size_t size)
 {
 	t_stack	*new;
 

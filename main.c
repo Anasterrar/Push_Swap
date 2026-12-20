@@ -6,14 +6,15 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/14 00:04:03 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/19 03:56:12 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 07:36:55 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stdlib.h>
+#include "push_swap.h"
 
 int	main(int argc, char **argv)
 {
+	(void) argc;
+	(void) argv;
 	return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/19 06:18:25 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/19 06:19:43 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/20 00:44:00 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,5 @@
 
 void	destroy_state(t_state *state)
 {
-	free(state->strategy);
 	free(state);
 }

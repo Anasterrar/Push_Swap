@@ -7,13 +7,35 @@ CFLAGS = -Wall -Wextra -Werror
 
 CC = gcc
 
-INCLUDES = -Iincludes
+INCLUDES = -I includes
 
-LIBFT = lib/libft.a
 ################################
 ########### SOURCES ############
 
-SRCS =	
+SRCS =	main.c \
+		src/utils/ft_atoi.c \
+		src/utils/ft_putchar.c \
+		src/utils/ft_putstr.c \
+		src/utils/ft_strcmp.c \
+		src/utils/ft_strdup.c \
+		src/utils/ft_strlen.c \
+		src/utils/print_stack.c \
+		src/utils/shift_down.c \
+		src/utils/shift_up.c \
+		src/state_manager/state_init.c \
+		src/state_manager/print_state.c \
+		src/state_manager/destroy_state.c \
+		src/stack/create_stack.c \
+		src/stack/destroy_stack.c \
+		src/stack/fill_stack.c \
+		src/operations/push_stack.c \
+		src/operations/reverse_rotate_stack.c \
+		src/operations/rotate_stack.c \
+		src/operations/swap_stack.c \
+		src/check_arguments/check_arg.c \
+		src/check_arguments/is_invalid_numbers.c \
+		src/check_arguments/invalid_option.c \
+		src/check_arguments/is_repetitions.c
 
 OBJ = ${SRCS:.c=.o}
 
@@ -26,7 +48,6 @@ all : ${NAME}
 	$(CC) $(CFLAGS) ${INCLUDES} -c $< -o $@
 
 ${NAME}: ${OBJ}
-	cp ${LIBFT} ${NAME}
 	$(CC) $(CFLAGS) ${INCLUDES} ${OBJ} -o ${NAME} 
 
 clean:
