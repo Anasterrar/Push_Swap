@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/19 06:08:10 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/20 00:29:36 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/22 00:25:45 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,8 +32,8 @@ static t_state	*create_state(void)
 	state = malloc(sizeof(t_state));
 	if (!state)
 		return (NULL);
-	state->bench_mode = 0;
-	state->strategy = 3;
+	state->bench_mode = FALSE;
+	state->strategy = ADAPTIVE;
 	return (state);
 }
 
@@ -49,7 +49,7 @@ t_state	*state_init(int argc, char **argv)
 	while (i < argc)
 	{
 		if (!ft_strcmp(argv[i], "--bench"))
-			state->bench_mode = 1;
+			state->bench_mode = TRUE;
 		else if (argv[i][0] == '-' && ft_strcmp(argv[i], "--bench") != 0)
 			state->strategy = get_strategy(argv[i]);
 		i++;

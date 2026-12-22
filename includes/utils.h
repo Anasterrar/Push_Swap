@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/14 00:19:14 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/20 02:23:02 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/22 00:49:05 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,3 +20,5 @@ size_t	ft_strlen(const char *str);
 void	shift_up(int *stack, unsigned int last);
 void	shift_down(int *stack, unsigned int last);
 void	ft_putchar_fd(char c, int fd);
+void	ft_putstr_fd(char *str, int fd);
+int		is_num(char c);

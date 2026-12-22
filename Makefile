@@ -14,14 +14,15 @@ INCLUDES = -I includes
 
 SRCS =	main.c \
 		src/utils/ft_atoi.c \
-		src/utils/ft_putchar.c \
-		src/utils/ft_putstr.c \
+		src/utils/ft_putchar_fd.c \
+		src/utils/ft_putstr_fd.c \
 		src/utils/ft_strcmp.c \
 		src/utils/ft_strdup.c \
 		src/utils/ft_strlen.c \
 		src/utils/print_stack.c \
 		src/utils/shift_down.c \
 		src/utils/shift_up.c \
+		src/utils/is_num.c \
 		src/state_manager/state_init.c \
 		src/state_manager/print_state.c \
 		src/state_manager/destroy_state.c \
@@ -33,9 +34,13 @@ SRCS =	main.c \
 		src/operations/rotate_stack.c \
 		src/operations/swap_stack.c \
 		src/check_arguments/check_arg.c \
-		src/check_arguments/is_invalid_numbers.c \
-		src/check_arguments/invalid_option.c \
-		src/check_arguments/is_repetitions.c
+		src/check_arguments/is_invalid_options.c \
+		src/check_arguments/is_repetitions.c \
+		src/check_arguments/is_invalid_numbers/check_format.c \
+		src/check_arguments/is_invalid_numbers/is_invalid_numbers.c \
+		src/check_arguments/is_invalid_numbers/is_multiple_series.c \
+		src/check_arguments/is_invalid_numbers/is_not_numbers.c \
+		src/debug/handle_error.c
 
 OBJ = ${SRCS:.c=.o}
 

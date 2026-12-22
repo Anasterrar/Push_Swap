@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/20 02:57:43 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/20 03:01:00 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/21 10:53:26 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,10 @@ int	is_repetition(int argc, char **argv)
 		while (y < argc)
 		{
 			if (!ft_strcmp(argv[i], argv[y]))
-				return (1);
+				return (INVALID);
 			y++;
 		}
 		i++;
 	}
-	return (0);
+	return (VALID);
 }

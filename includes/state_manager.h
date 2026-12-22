@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/19 06:20:22 by annaoui          #+#    #+#              */
-/*   Updated: 2026/12/20 00:53:42 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/12/22 00:23:52 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ typedef enum e_strategy
 
 typedef struct s_state
 {
-	int			bench_mode;
+	t_bool		bench_mode;
 	t_strategy	strategy;
 }	t_state;
 
